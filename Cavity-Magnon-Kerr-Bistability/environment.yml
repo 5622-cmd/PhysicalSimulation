@@ -1,0 +1,12 @@
+name: cavity-magnon
+
+channels:
+  - defaults
+
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - ipykernel

@@ -1,0 +1,2 @@
+﻿configuration,K,drive_power_at_linear_instability,critical_eigenvalue_real,critical_eigenvalue_imag,interpretation
+Effective detuning mirrored: K=-1,-1.0,0.2507478155015686,-1.479278500456141e-14,1.6111916230265355,oscillatory linear-instability threshold; nonlinear Hopf type not yet verified

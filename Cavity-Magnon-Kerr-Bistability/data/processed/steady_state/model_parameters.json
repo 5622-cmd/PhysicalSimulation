@@ -1,0 +1,32 @@
+{
+  "model": "two_mode_mean_field_cavity_magnon_kerr",
+  "parameter_type": "dimensionless demonstration parameters; not experimental YIG data",
+  "units": "normalized dimensionless units",
+  "input_parameters": {
+    "delta_c": 2.0,
+    "delta_m": -2.0,
+    "g_m": 0.5,
+    "kappa": 0.5,
+    "gamma_m": 0.2,
+    "K": 1.0
+  },
+  "derived_parameters": {
+    "Delta_eff": -2.123076923076923,
+    "Gamma_eff": 0.23076923076923078
+  },
+  "fold_points": {
+    "Fold_1_local_maximum": {
+      "magnon_occupation": 0.35541736799875717,
+      "drive_power": 0.7135862366696364
+    },
+    "Fold_2_local_minimum": {
+      "magnon_occupation": 1.0599672473858583,
+      "drive_power": 0.014122457003554467
+    }
+  },
+  "bistable_drive_power_interval": {
+    "lower_exclusive": 0.014122457003554467,
+    "upper_exclusive": 0.7135862366696364
+  },
+  "selected_drive_power_for_stability_table": 0.36385434683659545
+}
